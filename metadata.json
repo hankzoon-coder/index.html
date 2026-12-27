@@ -1,0 +1,6 @@
+{
+  "name": "寶可夢圖鑑百科",
+  "description": "收錄全國 1,025 隻寶可夢的完整繁體中文百科全書，提供進階篩選、歷代圖鑑說明、種族值與實戰能力計算、進化鏈、招式表、屬性相剋矩陣、對比實驗室與互動測驗。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
